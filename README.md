@@ -1,6 +1,6 @@
 # GPT from Scratch
 
-A GPT-124M model implemented from scratch in PyTorch, following Sebastian Raschka's *Build a Large Language Model (From Scratch)* — Chapter 4 (architecture) and Chapter 5 (pretraining).
+A GPT-124M model implemented from scratch in PyTorch — architecture and pretraining.
 
 ## What's here
 
@@ -9,7 +9,7 @@ A GPT-124M model implemented from scratch in PyTorch, following Sebastian Raschk
 
 ## How to run it
 
-1. Put `the-verdict.txt` (the training text from Raschka's book) in the same folder as the notebook.
+1. Put `the-verdict.txt` (the training text) in the same folder as the notebook.
 2. Run `GPTPretraining.ipynb` top to bottom — it imports the model from `GPT_From_Scratch.py`.
 
 The model is 124M parameters (vocab 50,257, 12 layers, 12 heads, embedding size 768, context length 1024).
